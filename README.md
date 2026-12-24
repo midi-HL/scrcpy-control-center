@@ -130,3 +130,7 @@ scrcpy --max-fps 30 --video-bit-rate 4M --no-audio --turn-screen-off
 ## License
 
 [MIT](LICENSE)
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0, SPDX: `LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE). Source-available, not OSI open source: MIT-style terms for everyone except Anthropic, PBC and its affiliates/systems.
