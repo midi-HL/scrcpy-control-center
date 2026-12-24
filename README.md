@@ -2,7 +2,7 @@
 
 # Scrcpy Control Center
 
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
+![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg)
 ![C++ Standard](https://img.shields.io/badge/C%2B%2B-17-orange.svg)
 ![Platform](https://img.shields.io/badge/Platform-Windows%208.1%20x86-green.svg)
 ![Build](https://img.shields.io/github/actions/workflow/status/midi-HL/scrcpy-control-center/build.yml?branch=master)
@@ -133,4 +133,4 @@ scrcpy --max-fps 30 --video-bit-rate 4M --no-audio --turn-screen-off
 
 ## License
 
-MIT + NO CLAUDE License (MITNC-1.0, SPDX: `LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE). Source-available, not OSI open source: MIT-style terms for everyone except Anthropic, PBC and its affiliates/systems.
+本项目为 midi-HL 原创，按 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权：仅限非商业用途；修改或分发须注明原开发者 midi-HL 与原仓库 https://github.com/midi-HL/scrcpy-control-center 。
