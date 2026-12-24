@@ -1,6 +1,6 @@
 # Third-party notices
 
-Bundled third-party code under `third_party/` remains under its original licenses and is NOT covered by this repository's MITNC-1.0 license:
+Bundled third-party code under `third_party/` remains under its original licenses and is NOT covered by this repository's PolyForm Noncommercial License 1.0.0:
 
 - Dear ImGui (`third_party/imgui/`): MIT License, see `third_party/imgui/LICENSE.txt`.
 - nlohmann/json (`third_party/nlohmann/json.hpp`): MIT License, see the license header in the file.
